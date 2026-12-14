@@ -1,0 +1,2278 @@
+{
+ "_": {
+  "source": "KB engine POST /api/v1/calc/run (Kuberlekha v0.22.0), recorded 2026-12-14",
+  "what": "linked results: the source screen inputs and the target screen inputs after the link filled them (balance today taken on 2026-12-14 for the loan start 2023-06-10)"
+ },
+ "cases": [
+  {
+   "source": "capm",
+   "target": "wacc",
+   "field": "ke",
+   "sourceInputs": {
+    "rf": "7",
+    "beta": "1.2",
+    "rm": "12",
+    "expected": "",
+    "sm": "",
+    "target_sd": ""
+   },
+   "source_kb": {
+    "answer": "13",
+    "values": {
+     "mrp": "5",
+     "premium": "6"
+    }
+   },
+   "targetInputs": {
+    "equity": "6000",
+    "debt": "4000",
+    "preferred": "0",
+    "ke_by": "given",
+    "rf": "7",
+    "beta": "1.1",
+    "mrp": "6",
+    "ke": "13",
+    "kd": "9",
+    "tax": "25.17",
+    "kp": ""
+   },
+   "target_kb": {
+    "answer": "10.4939",
+    "values": {
+     "ke": "13",
+     "kd_after": "6.7347",
+     "we": "60",
+     "wd": "40"
+    }
+   }
+  },
+  {
+   "source": "wacc",
+   "target": "dcf",
+   "field": "rate",
+   "sourceInputs": {
+    "equity": "6000",
+    "debt": "4000",
+    "preferred": "0",
+    "ke_by": "given",
+    "rf": "7",
+    "beta": "1.1",
+    "mrp": "6",
+    "ke": "13",
+    "kd": "9",
+    "tax": "25.17",
+    "kp": ""
+   },
+   "source_kb": {
+    "answer": "10.4939",
+    "values": {
+     "ke": "13",
+     "kd_after": "6.7347",
+     "we": "60",
+     "wd": "40"
+    }
+   },
+   "targetInputs": {
+    "basis": "fcff",
+    "fcf": [
+     {
+      "year": "1",
+      "fcf": "1200"
+     },
+     {
+      "year": "2",
+      "fcf": "1380"
+     },
+     {
+      "year": "3",
+      "fcf": "1560"
+     },
+     {
+      "year": "4",
+      "fcf": "1720"
+     },
+     {
+      "year": "5",
+      "fcf": "1850"
+     }
+    ],
+    "rate": "10.49388",
+    "terminal": "growth",
+    "g": "5",
+    "multiple": "12",
+    "metric": "2600",
+    "net_debt": "3000",
+    "shares": "100",
+    "price": ""
+   },
+   "target_kb": {
+    "answer": "27117.90",
+    "values": {
+     "pv_flows": "5649.94",
+     "tv": "35357.53",
+     "pv_tv": "21467.96",
+     "tv_share": "79.1653",
+     "equity": "24117.90",
+     "per_share": "241.18"
+    }
+   }
+  },
+  {
+   "source": "wacc",
+   "target": "cash_flows",
+   "field": "rate",
+   "sourceInputs": {
+    "equity": "6000",
+    "debt": "4000",
+    "preferred": "0",
+    "ke_by": "given",
+    "rf": "7",
+    "beta": "1.1",
+    "mrp": "6",
+    "ke": "13",
+    "kd": "9",
+    "tax": "25.17",
+    "kp": ""
+   },
+   "source_kb": {
+    "answer": "10.4939",
+    "values": {
+     "ke": "13",
+     "kd_after": "6.7347",
+     "we": "60",
+     "wd": "40"
+    }
+   },
+   "targetInputs": {
+    "flows": [
+     {
+      "amount": "-100000"
+     },
+     {
+      "amount": "30000"
+     },
+     {
+      "amount": "35000"
+     },
+     {
+      "amount": "40000"
+     },
+     {
+      "amount": "45000"
+     }
+    ],
+    "rate": "10.49388",
+    "per_year": "1",
+    "finance_rate": "",
+    "reinvest_rate": ""
+   },
+   "target_kb": {
+    "answer": "15659.61",
+    "values": {
+     "nfv": "23341.77",
+     "irr": "17.0937",
+     "pi": "1.1566",
+     "eaa": "4993.07",
+     "mirr": "14.5866",
+     "payback": "2.875",
+     "discounted_payback": "3.4813",
+     "inflows": "150000.00",
+     "outflows": "-100000.00"
+    }
+   }
+  },
+  {
+   "source": "capm",
+   "target": "ddm",
+   "field": "r",
+   "sourceInputs": {
+    "rf": "7",
+    "beta": "1.2",
+    "rm": "12",
+    "expected": "",
+    "sm": "",
+    "target_sd": ""
+   },
+   "source_kb": {
+    "answer": "13",
+    "values": {
+     "mrp": "5",
+     "premium": "6"
+    }
+   },
+   "targetInputs": {
+    "model": "gordon",
+    "d0": "10",
+    "r": "13",
+    "g": "6",
+    "g1": "15",
+    "n": "5",
+    "h": "5",
+    "g2": "6",
+    "price": "",
+    "eps": ""
+   },
+   "target_kb": {
+    "answer": "151.43",
+    "values": {
+     "d1": "10.60",
+     "yield": "7"
+    }
+   }
+  },
+  {
+   "source": "dupont",
+   "target": "multiples",
+   "field": "roe",
+   "sourceInputs": {
+    "net_income": "1200",
+    "sales": "15000",
+    "assets": "12000",
+    "equity": "6000",
+    "ebt": "1600",
+    "ebit": "2000"
+   },
+   "source_kb": {
+    "answer": "20",
+    "values": {
+     "margin": "8",
+     "turnover": "1.25",
+     "leverage": "2",
+     "roa": "10",
+     "tax_burden": "0.75",
+     "interest_burden": "0.8",
+     "ebit_margin": "13.3333"
+    }
+   },
+   "targetInputs": {
+    "roe": "20",
+    "payout": "40",
+    "r": "12",
+    "eps": "",
+    "price": "",
+    "ev": "",
+    "ebitda": ""
+   },
+   "target_kb": {
+    "error": "no_solution",
+    "message": "The required return must be above the sustainable growth (retention × ROE)."
+   }
+  },
+  {
+   "source": "multiples",
+   "target": "ddm",
+   "field": "g",
+   "sourceInputs": {
+    "roe": "20",
+    "payout": "40",
+    "r": "15",
+    "eps": "",
+    "price": "",
+    "ev": "",
+    "ebitda": ""
+   },
+   "source_kb": {
+    "answer": "12",
+    "values": {
+     "pe_lead": "13.3333",
+     "pe_trail": "14.9333",
+     "pb": "2.6667"
+    }
+   },
+   "targetInputs": {
+    "model": "gordon",
+    "d0": "10",
+    "r": "13",
+    "g": "12",
+    "g1": "15",
+    "n": "5",
+    "h": "5",
+    "g2": "6",
+    "price": "",
+    "eps": ""
+   },
+   "target_kb": {
+    "answer": "1120.00",
+    "values": {
+     "d1": "11.20",
+     "yield": "1"
+    }
+   }
+  },
+  {
+   "source": "prices",
+   "target": "return_series",
+   "field": "data",
+   "sourceInputs": {
+    "data": [
+     {
+      "date": "2025-03-31",
+      "price": "100"
+     },
+     {
+      "date": "2025-04-30",
+      "price": "103.2"
+     },
+     {
+      "date": "2025-05-31",
+      "price": "99.8"
+     },
+     {
+      "date": "2025-06-30",
+      "price": "106.4"
+     },
+     {
+      "date": "2025-07-31",
+      "price": "104.1"
+     },
+     {
+      "date": "2025-08-31",
+      "price": "97.5"
+     },
+     {
+      "date": "2025-09-30",
+      "price": "101.9"
+     },
+     {
+      "date": "2025-10-31",
+      "price": "108.3"
+     },
+     {
+      "date": "2025-11-30",
+      "price": "110.0"
+     },
+     {
+      "date": "2025-12-31",
+      "price": "106.2"
+     },
+     {
+      "date": "2026-01-31",
+      "price": "112.5"
+     },
+     {
+      "date": "2026-02-28",
+      "price": "115.1"
+     },
+     {
+      "date": "2026-03-31",
+      "price": "113.4"
+     }
+    ],
+    "per_year": "12"
+   },
+   "source_kb": {
+    "answer": "15.1717",
+    "values": {
+     "total": "13.4",
+     "cagr": "13.4",
+     "vol_period": "4.3797",
+     "mean_period": "1.141",
+     "max_dd": "-8.3647",
+     "dd_from": "2025-06-30",
+     "dd_to": "2025-08-31",
+     "dd_back": "2025-10-31",
+     "calmar": "1.602",
+     "current_dd": "-1.477",
+     "best": "6.6132",
+     "worst": "-6.3401"
+    }
+   },
+   "targetInputs": {
+    "data": [
+     {
+      "period": "1",
+      "r": "3.2"
+     },
+     {
+      "period": "2",
+      "r": "-3.29457364341"
+     },
+     {
+      "period": "3",
+      "r": "6.61322645291"
+     },
+     {
+      "period": "4",
+      "r": "-2.16165413534"
+     },
+     {
+      "period": "5",
+      "r": "-6.34005763689"
+     },
+     {
+      "period": "6",
+      "r": "4.51282051282"
+     },
+     {
+      "period": "7",
+      "r": "6.2806673209"
+     },
+     {
+      "period": "8",
+      "r": "1.56971375808"
+     },
+     {
+      "period": "9",
+      "r": "-3.45454545455"
+     },
+     {
+      "period": "10",
+      "r": "5.93220338983"
+     },
+     {
+      "period": "11",
+      "r": "2.31111111111"
+     },
+     {
+      "period": "12",
+      "r": "-1.47697654214"
+     }
+    ],
+    "per_year": "12",
+    "window": "6"
+   },
+   "target_kb": {
+    "answer": "13.4",
+    "values": {
+     "arith": "1.141",
+     "geo": "1.0534",
+     "annual": "13.4",
+     "annual_arith": "13.6919",
+     "best": "6.6132",
+     "worst": "-6.3401",
+     "positive": "7",
+     "count": "12",
+     "roll_avg": "16.4385",
+     "roll_min": "-0.3756",
+     "roll_max": "39.3611",
+     "roll_neg": "1"
+    }
+   }
+  },
+  {
+   "source": "prices",
+   "target": "stats_one",
+   "field": "data",
+   "sourceInputs": {
+    "data": [
+     {
+      "date": "2025-03-31",
+      "price": "100"
+     },
+     {
+      "date": "2025-04-30",
+      "price": "103.2"
+     },
+     {
+      "date": "2025-05-31",
+      "price": "99.8"
+     },
+     {
+      "date": "2025-06-30",
+      "price": "106.4"
+     },
+     {
+      "date": "2025-07-31",
+      "price": "104.1"
+     },
+     {
+      "date": "2025-08-31",
+      "price": "97.5"
+     },
+     {
+      "date": "2025-09-30",
+      "price": "101.9"
+     },
+     {
+      "date": "2025-10-31",
+      "price": "108.3"
+     },
+     {
+      "date": "2025-11-30",
+      "price": "110.0"
+     },
+     {
+      "date": "2025-12-31",
+      "price": "106.2"
+     },
+     {
+      "date": "2026-01-31",
+      "price": "112.5"
+     },
+     {
+      "date": "2026-02-28",
+      "price": "115.1"
+     },
+     {
+      "date": "2026-03-31",
+      "price": "113.4"
+     }
+    ],
+    "per_year": "12"
+   },
+   "source_kb": {
+    "answer": "15.1717",
+    "values": {
+     "total": "13.4",
+     "cagr": "13.4",
+     "vol_period": "4.3797",
+     "mean_period": "1.141",
+     "max_dd": "-8.3647",
+     "dd_from": "2025-06-30",
+     "dd_to": "2025-08-31",
+     "dd_back": "2025-10-31",
+     "calmar": "1.602",
+     "current_dd": "-1.477",
+     "best": "6.6132",
+     "worst": "-6.3401"
+    }
+   },
+   "targetInputs": {
+    "data": [
+     {
+      "x": "3.2"
+     },
+     {
+      "x": "-3.29457364341"
+     },
+     {
+      "x": "6.61322645291"
+     },
+     {
+      "x": "-2.16165413534"
+     },
+     {
+      "x": "-6.34005763689"
+     },
+     {
+      "x": "4.51282051282"
+     },
+     {
+      "x": "6.2806673209"
+     },
+     {
+      "x": "1.56971375808"
+     },
+     {
+      "x": "-3.45454545455"
+     },
+     {
+      "x": "5.93220338983"
+     },
+     {
+      "x": "2.31111111111"
+     },
+     {
+      "x": "-1.47697654214"
+     }
+    ],
+    "target": "0",
+    "percentile": "90",
+    "z_of": "",
+    "chebyshev_k": "2"
+   },
+   "target_kb": {
+    "answer": "1.140995",
+    "values": {
+     "count": "12",
+     "sum": "13.691935",
+     "median": "1.940412",
+     "mode": "none (no value repeats)",
+     "min": "-6.340058",
+     "max": "6.613226",
+     "range": "12.953284",
+     "q1": "-2.444884",
+     "q3": "4.867666",
+     "iqr": "7.31255",
+     "var_s": "19.18178",
+     "var_p": "17.583299",
+     "sd_s": "4.379701",
+     "sd_p": "4.193244",
+     "cv": "3.8385",
+     "se": "1.264311",
+     "skew": "-0.257894",
+     "kurt": "-1.291635",
+     "semivariance": "6.348967",
+     "semideviation": "2.519716",
+     "percentile": "6.245821",
+     "chebyshev": "75"
+    }
+   }
+  },
+  {
+   "source": "prices",
+   "target": "var",
+   "field": "mean",
+   "sourceInputs": {
+    "data": [
+     {
+      "date": "2025-03-31",
+      "price": "100"
+     },
+     {
+      "date": "2025-04-30",
+      "price": "103.2"
+     },
+     {
+      "date": "2025-05-31",
+      "price": "99.8"
+     },
+     {
+      "date": "2025-06-30",
+      "price": "106.4"
+     },
+     {
+      "date": "2025-07-31",
+      "price": "104.1"
+     },
+     {
+      "date": "2025-08-31",
+      "price": "97.5"
+     },
+     {
+      "date": "2025-09-30",
+      "price": "101.9"
+     },
+     {
+      "date": "2025-10-31",
+      "price": "108.3"
+     },
+     {
+      "date": "2025-11-30",
+      "price": "110.0"
+     },
+     {
+      "date": "2025-12-31",
+      "price": "106.2"
+     },
+     {
+      "date": "2026-01-31",
+      "price": "112.5"
+     },
+     {
+      "date": "2026-02-28",
+      "price": "115.1"
+     },
+     {
+      "date": "2026-03-31",
+      "price": "113.4"
+     }
+    ],
+    "per_year": "12"
+   },
+   "source_kb": {
+    "answer": "15.1717",
+    "values": {
+     "total": "13.4",
+     "cagr": "13.4",
+     "vol_period": "4.3797",
+     "mean_period": "1.141",
+     "max_dd": "-8.3647",
+     "dd_from": "2025-06-30",
+     "dd_to": "2025-08-31",
+     "dd_back": "2025-10-31",
+     "calmar": "1.602",
+     "current_dd": "-1.477",
+     "best": "6.6132",
+     "worst": "-6.3401"
+    }
+   },
+   "targetInputs": {
+    "method": "parametric",
+    "amount": "1000000",
+    "confidence": "95",
+    "days": "1",
+    "mean": "13.6919351333",
+    "sd": "15.1717290785",
+    "basis": "252",
+    "returns": [
+     {
+      "r": "1.2"
+     },
+     {
+      "r": "-0.8"
+     },
+     {
+      "r": "0.5"
+     },
+     {
+      "r": "-2.1"
+     },
+     {
+      "r": "1.7"
+     },
+     {
+      "r": "0.3"
+     },
+     {
+      "r": "-1.4"
+     },
+     {
+      "r": "2.2"
+     },
+     {
+      "r": "-0.6"
+     },
+     {
+      "r": "0.9"
+     },
+     {
+      "r": "-3.0"
+     },
+     {
+      "r": "1.1"
+     },
+     {
+      "r": "0.4"
+     },
+     {
+      "r": "-0.2"
+     },
+     {
+      "r": "1.8"
+     },
+     {
+      "r": "-1.1"
+     },
+     {
+      "r": "0.7"
+     },
+     {
+      "r": "-2.5"
+     },
+     {
+      "r": "1.3"
+     },
+     {
+      "r": "0.1"
+     }
+    ]
+   },
+   "target_kb": {
+    "answer": "15177.01",
+    "values": {
+     "var_pct": "1.5177",
+     "es": "19170.62",
+     "z": "1.644854",
+     "prob": "5"
+    }
+   }
+  },
+  {
+   "source": "prices",
+   "target": "var",
+   "field": "sd",
+   "sourceInputs": {
+    "data": [
+     {
+      "date": "2025-03-31",
+      "price": "100"
+     },
+     {
+      "date": "2025-04-30",
+      "price": "103.2"
+     },
+     {
+      "date": "2025-05-31",
+      "price": "99.8"
+     },
+     {
+      "date": "2025-06-30",
+      "price": "106.4"
+     },
+     {
+      "date": "2025-07-31",
+      "price": "104.1"
+     },
+     {
+      "date": "2025-08-31",
+      "price": "97.5"
+     },
+     {
+      "date": "2025-09-30",
+      "price": "101.9"
+     },
+     {
+      "date": "2025-10-31",
+      "price": "108.3"
+     },
+     {
+      "date": "2025-11-30",
+      "price": "110.0"
+     },
+     {
+      "date": "2025-12-31",
+      "price": "106.2"
+     },
+     {
+      "date": "2026-01-31",
+      "price": "112.5"
+     },
+     {
+      "date": "2026-02-28",
+      "price": "115.1"
+     },
+     {
+      "date": "2026-03-31",
+      "price": "113.4"
+     }
+    ],
+    "per_year": "12"
+   },
+   "source_kb": {
+    "answer": "15.1717",
+    "values": {
+     "total": "13.4",
+     "cagr": "13.4",
+     "vol_period": "4.3797",
+     "mean_period": "1.141",
+     "max_dd": "-8.3647",
+     "dd_from": "2025-06-30",
+     "dd_to": "2025-08-31",
+     "dd_back": "2025-10-31",
+     "calmar": "1.602",
+     "current_dd": "-1.477",
+     "best": "6.6132",
+     "worst": "-6.3401"
+    }
+   },
+   "targetInputs": {
+    "method": "parametric",
+    "amount": "1000000",
+    "confidence": "95",
+    "days": "1",
+    "mean": "13.6919351333",
+    "sd": "15.1717290785",
+    "basis": "252",
+    "returns": [
+     {
+      "r": "1.2"
+     },
+     {
+      "r": "-0.8"
+     },
+     {
+      "r": "0.5"
+     },
+     {
+      "r": "-2.1"
+     },
+     {
+      "r": "1.7"
+     },
+     {
+      "r": "0.3"
+     },
+     {
+      "r": "-1.4"
+     },
+     {
+      "r": "2.2"
+     },
+     {
+      "r": "-0.6"
+     },
+     {
+      "r": "0.9"
+     },
+     {
+      "r": "-3.0"
+     },
+     {
+      "r": "1.1"
+     },
+     {
+      "r": "0.4"
+     },
+     {
+      "r": "-0.2"
+     },
+     {
+      "r": "1.8"
+     },
+     {
+      "r": "-1.1"
+     },
+     {
+      "r": "0.7"
+     },
+     {
+      "r": "-2.5"
+     },
+     {
+      "r": "1.3"
+     },
+     {
+      "r": "0.1"
+     }
+    ]
+   },
+   "target_kb": {
+    "answer": "15177.01",
+    "values": {
+     "var_pct": "1.5177",
+     "es": "19170.62",
+     "z": "1.644854",
+     "prob": "5"
+    }
+   }
+  },
+  {
+   "source": "prices",
+   "target": "safety_first",
+   "field": "data",
+   "sourceInputs": {
+    "data": [
+     {
+      "date": "2025-03-31",
+      "price": "100"
+     },
+     {
+      "date": "2025-04-30",
+      "price": "103.2"
+     },
+     {
+      "date": "2025-05-31",
+      "price": "99.8"
+     },
+     {
+      "date": "2025-06-30",
+      "price": "106.4"
+     },
+     {
+      "date": "2025-07-31",
+      "price": "104.1"
+     },
+     {
+      "date": "2025-08-31",
+      "price": "97.5"
+     },
+     {
+      "date": "2025-09-30",
+      "price": "101.9"
+     },
+     {
+      "date": "2025-10-31",
+      "price": "108.3"
+     },
+     {
+      "date": "2025-11-30",
+      "price": "110.0"
+     },
+     {
+      "date": "2025-12-31",
+      "price": "106.2"
+     },
+     {
+      "date": "2026-01-31",
+      "price": "112.5"
+     },
+     {
+      "date": "2026-02-28",
+      "price": "115.1"
+     },
+     {
+      "date": "2026-03-31",
+      "price": "113.4"
+     }
+    ],
+    "per_year": "12"
+   },
+   "source_kb": {
+    "answer": "15.1717",
+    "values": {
+     "total": "13.4",
+     "cagr": "13.4",
+     "vol_period": "4.3797",
+     "mean_period": "1.141",
+     "max_dd": "-8.3647",
+     "dd_from": "2025-06-30",
+     "dd_to": "2025-08-31",
+     "dd_back": "2025-10-31",
+     "calmar": "1.602",
+     "current_dd": "-1.477",
+     "best": "6.6132",
+     "worst": "-6.3401"
+    }
+   },
+   "targetInputs": {
+    "threshold": "4",
+    "data": [
+     {
+      "name": "Risk",
+      "er": "13.6919351333",
+      "sd": "15.1717290785"
+     },
+     {
+      "name": "B",
+      "er": "11",
+      "sd": "20"
+     },
+     {
+      "name": "C",
+      "er": "6.5",
+      "sd": "5"
+     }
+    ]
+   },
+   "target_kb": {
+    "answer": "Risk",
+    "values": {
+     "sfr": "0.6388",
+     "shortfall": "26.1471"
+    }
+   }
+  },
+  {
+   "source": "stats_two",
+   "target": "capm",
+   "field": "beta",
+   "sourceInputs": {
+    "data": [
+     {
+      "x": "1.2",
+      "y": "1.9"
+     },
+     {
+      "x": "-0.8",
+      "y": "-1.4"
+     },
+     {
+      "x": "2.5",
+      "y": "3.1"
+     },
+     {
+      "x": "0.4",
+      "y": "0.2"
+     },
+     {
+      "x": "-1.6",
+      "y": "-2.3"
+     },
+     {
+      "x": "3.1",
+      "y": "3.8"
+     },
+     {
+      "x": "0.9",
+      "y": "1.5"
+     },
+     {
+      "x": "-0.3",
+      "y": "-0.1"
+     }
+    ],
+    "x0": ""
+   },
+   "source_kb": {
+    "answer": "0.989695",
+    "values": {
+     "cov_s": "3.363929",
+     "cov_p": "2.943438",
+     "slope": "1.314401",
+     "intercept": "-0.049721",
+     "r2": "0.979497",
+     "steyx": "0.328604",
+     "t_slope": "16.930245",
+     "t_corr": "16.930245",
+     "mean_x": "0.675",
+     "mean_y": "0.8375",
+     "sd_x": "1.599777",
+     "sd_y": "2.124643"
+    }
+   },
+   "targetInputs": {
+    "rf": "7",
+    "beta": "1.31440133966",
+    "rm": "12",
+    "expected": "",
+    "sm": "",
+    "target_sd": ""
+   },
+   "target_kb": {
+    "answer": "13.572",
+    "values": {
+     "mrp": "5",
+     "premium": "6.572"
+    }
+   }
+  },
+  {
+   "source": "prices",
+   "target": "black_scholes",
+   "field": "vol",
+   "sourceInputs": {
+    "data": [
+     {
+      "date": "2025-03-31",
+      "price": "100"
+     },
+     {
+      "date": "2025-04-30",
+      "price": "103.2"
+     },
+     {
+      "date": "2025-05-31",
+      "price": "99.8"
+     },
+     {
+      "date": "2025-06-30",
+      "price": "106.4"
+     },
+     {
+      "date": "2025-07-31",
+      "price": "104.1"
+     },
+     {
+      "date": "2025-08-31",
+      "price": "97.5"
+     },
+     {
+      "date": "2025-09-30",
+      "price": "101.9"
+     },
+     {
+      "date": "2025-10-31",
+      "price": "108.3"
+     },
+     {
+      "date": "2025-11-30",
+      "price": "110.0"
+     },
+     {
+      "date": "2025-12-31",
+      "price": "106.2"
+     },
+     {
+      "date": "2026-01-31",
+      "price": "112.5"
+     },
+     {
+      "date": "2026-02-28",
+      "price": "115.1"
+     },
+     {
+      "date": "2026-03-31",
+      "price": "113.4"
+     }
+    ],
+    "per_year": "12"
+   },
+   "source_kb": {
+    "answer": "15.1717",
+    "values": {
+     "total": "13.4",
+     "cagr": "13.4",
+     "vol_period": "4.3797",
+     "mean_period": "1.141",
+     "max_dd": "-8.3647",
+     "dd_from": "2025-06-30",
+     "dd_to": "2025-08-31",
+     "dd_back": "2025-10-31",
+     "calmar": "1.602",
+     "current_dd": "-1.477",
+     "best": "6.6132",
+     "worst": "-6.3401"
+    }
+   },
+   "targetInputs": {
+    "solve": "price",
+    "spot": "42",
+    "strike": "40",
+    "time_in": "years",
+    "years": "0.5",
+    "days": "30",
+    "r": "7",
+    "q": "0",
+    "rate_type": "continuous",
+    "vol": "15.1717290785",
+    "option": "call",
+    "market": "4.76"
+   },
+   "target_kb": {
+    "answer": "3.91",
+    "values": {
+     "put": "0.54",
+     "d1": "0.83468",
+     "d2": "0.727399",
+     "delta_c": "0.798051",
+     "delta_p": "-0.201949",
+     "gamma": "0.062497",
+     "vega": "0.08363",
+     "theta_c": "-0.009154",
+     "theta_p": "-0.001747",
+     "rho_c": "0.148029",
+     "rho_p": "-0.045092"
+    }
+   }
+  },
+  {
+   "source": "prices",
+   "target": "binomial",
+   "field": "vol",
+   "sourceInputs": {
+    "data": [
+     {
+      "date": "2025-03-31",
+      "price": "100"
+     },
+     {
+      "date": "2025-04-30",
+      "price": "103.2"
+     },
+     {
+      "date": "2025-05-31",
+      "price": "99.8"
+     },
+     {
+      "date": "2025-06-30",
+      "price": "106.4"
+     },
+     {
+      "date": "2025-07-31",
+      "price": "104.1"
+     },
+     {
+      "date": "2025-08-31",
+      "price": "97.5"
+     },
+     {
+      "date": "2025-09-30",
+      "price": "101.9"
+     },
+     {
+      "date": "2025-10-31",
+      "price": "108.3"
+     },
+     {
+      "date": "2025-11-30",
+      "price": "110.0"
+     },
+     {
+      "date": "2025-12-31",
+      "price": "106.2"
+     },
+     {
+      "date": "2026-01-31",
+      "price": "112.5"
+     },
+     {
+      "date": "2026-02-28",
+      "price": "115.1"
+     },
+     {
+      "date": "2026-03-31",
+      "price": "113.4"
+     }
+    ],
+    "per_year": "12"
+   },
+   "source_kb": {
+    "answer": "15.1717",
+    "values": {
+     "total": "13.4",
+     "cagr": "13.4",
+     "vol_period": "4.3797",
+     "mean_period": "1.141",
+     "max_dd": "-8.3647",
+     "dd_from": "2025-06-30",
+     "dd_to": "2025-08-31",
+     "dd_back": "2025-10-31",
+     "calmar": "1.602",
+     "current_dd": "-1.477",
+     "best": "6.6132",
+     "worst": "-6.3401"
+    }
+   },
+   "targetInputs": {
+    "option": "put",
+    "style": "american",
+    "spot": "50",
+    "strike": "50",
+    "time_in": "years",
+    "years": "0.4166666667",
+    "days": "30",
+    "r": "7",
+    "q": "0",
+    "rate_type": "continuous",
+    "vol": "15.1717290785",
+    "steps": "5"
+   },
+   "target_kb": {
+    "answer": "1.50",
+    "values": {
+     "u": "1.04477",
+     "d": "0.957148",
+     "p": "0.555821",
+     "early": "4"
+    }
+   }
+  },
+  {
+   "source": "stats_one",
+   "target": "normal",
+   "field": "mean",
+   "sourceInputs": {
+    "data": [
+     {
+      "x": "3.2"
+     },
+     {
+      "x": "-3.29457364341"
+     },
+     {
+      "x": "6.61322645291"
+     },
+     {
+      "x": "-2.16165413534"
+     },
+     {
+      "x": "-6.34005763689"
+     },
+     {
+      "x": "4.51282051282"
+     },
+     {
+      "x": "6.2806673209"
+     },
+     {
+      "x": "1.56971375808"
+     },
+     {
+      "x": "-3.45454545455"
+     },
+     {
+      "x": "5.93220338983"
+     },
+     {
+      "x": "2.31111111111"
+     },
+     {
+      "x": "-1.47697654214"
+     }
+    ],
+    "target": "0",
+    "percentile": "90",
+    "z_of": "",
+    "chebyshev_k": "2"
+   },
+   "source_kb": {
+    "answer": "1.140995",
+    "values": {
+     "count": "12",
+     "sum": "13.691935",
+     "median": "1.940412",
+     "mode": "none (no value repeats)",
+     "min": "-6.340058",
+     "max": "6.613226",
+     "range": "12.953284",
+     "q1": "-2.444884",
+     "q3": "4.867666",
+     "iqr": "7.31255",
+     "var_s": "19.18178",
+     "var_p": "17.583299",
+     "sd_s": "4.379701",
+     "sd_p": "4.193244",
+     "cv": "3.8385",
+     "se": "1.264311",
+     "skew": "-0.257894",
+     "kurt": "-1.291635",
+     "semivariance": "6.348967",
+     "semideviation": "2.519716",
+     "percentile": "6.245821",
+     "chebyshev": "75"
+    }
+   },
+   "targetInputs": {
+    "mode": "prob",
+    "mean": "1.14099459444",
+    "sd": "4.37970093379",
+    "x": "1.96",
+    "x2": "-1.96",
+    "p": "95",
+    "confidence": "95",
+    "n": "1"
+   },
+   "target_kb": {
+    "answer": "57.417",
+    "values": {
+     "above": "42.583",
+     "z": "0.187",
+     "pdf": "0.08951"
+    }
+   }
+  },
+  {
+   "source": "stats_one",
+   "target": "normal",
+   "field": "sd",
+   "sourceInputs": {
+    "data": [
+     {
+      "x": "3.2"
+     },
+     {
+      "x": "-3.29457364341"
+     },
+     {
+      "x": "6.61322645291"
+     },
+     {
+      "x": "-2.16165413534"
+     },
+     {
+      "x": "-6.34005763689"
+     },
+     {
+      "x": "4.51282051282"
+     },
+     {
+      "x": "6.2806673209"
+     },
+     {
+      "x": "1.56971375808"
+     },
+     {
+      "x": "-3.45454545455"
+     },
+     {
+      "x": "5.93220338983"
+     },
+     {
+      "x": "2.31111111111"
+     },
+     {
+      "x": "-1.47697654214"
+     }
+    ],
+    "target": "0",
+    "percentile": "90",
+    "z_of": "",
+    "chebyshev_k": "2"
+   },
+   "source_kb": {
+    "answer": "1.140995",
+    "values": {
+     "count": "12",
+     "sum": "13.691935",
+     "median": "1.940412",
+     "mode": "none (no value repeats)",
+     "min": "-6.340058",
+     "max": "6.613226",
+     "range": "12.953284",
+     "q1": "-2.444884",
+     "q3": "4.867666",
+     "iqr": "7.31255",
+     "var_s": "19.18178",
+     "var_p": "17.583299",
+     "sd_s": "4.379701",
+     "sd_p": "4.193244",
+     "cv": "3.8385",
+     "se": "1.264311",
+     "skew": "-0.257894",
+     "kurt": "-1.291635",
+     "semivariance": "6.348967",
+     "semideviation": "2.519716",
+     "percentile": "6.245821",
+     "chebyshev": "75"
+    }
+   },
+   "targetInputs": {
+    "mode": "prob",
+    "mean": "1.14099459444",
+    "sd": "4.37970093379",
+    "x": "1.96",
+    "x2": "-1.96",
+    "p": "95",
+    "confidence": "95",
+    "n": "1"
+   },
+   "target_kb": {
+    "answer": "57.417",
+    "values": {
+     "above": "42.583",
+     "z": "0.187",
+     "pdf": "0.08951"
+    }
+   }
+  },
+  {
+   "source": "curve",
+   "target": "bond",
+   "field": "ytm",
+   "sourceInputs": {
+    "given": "par",
+    "curve": [
+     {
+      "year": "1",
+      "rate": "6.5"
+     },
+     {
+      "year": "2",
+      "rate": "6.8"
+     },
+     {
+      "year": "3",
+      "rate": "7.0"
+     },
+     {
+      "year": "4",
+      "rate": "7.1"
+     },
+     {
+      "year": "5",
+      "rate": "7.2"
+     }
+    ],
+    "from_year": "2",
+    "to_year": "5"
+   },
+   "source_kb": {
+    "answer": "7.238",
+    "values": {
+     "fwd_ab": "7.5241"
+    }
+   },
+   "targetInputs": {
+    "solve": "price",
+    "settlement": "2008-02-15",
+    "maturity": "2017-11-15",
+    "coupon": "5.75",
+    "ytm": "7.23798767817",
+    "price": "94.634361",
+    "redemption": "100",
+    "frequency": "2",
+    "basis": "0",
+    "face": "100000",
+    "shift_bp": "100",
+    "call_date": "",
+    "call_price": "100"
+   },
+   "target_kb": {
+    "answer": "89.707316",
+    "values": {
+     "ytm": "7.238",
+     "accrued": "1.4375",
+     "dirty": "91.144816",
+     "invoice": "91144.82",
+     "current": "6.4097",
+     "mac": "7.3409",
+     "mod": "7.084525",
+     "conv": "63.584951",
+     "pvbp": "0.064572",
+     "coupons": "20",
+     "est": "-6.7666",
+     "exact": "-6.7768"
+    }
+   }
+  },
+  {
+   "source": "retirement",
+   "target": "swp",
+   "field": "corpus",
+   "sourceInputs": {
+    "age": "35",
+    "retire_age": "60",
+    "life": "85",
+    "expense": "60000",
+    "inflation": "6",
+    "pre_return": "11",
+    "post_return": "7",
+    "have": "0",
+    "step_up": "0"
+   },
+   "source_kb": {
+    "answer": "68882963.85",
+    "values": {
+     "expense_then": "257512.24",
+     "have_fv": "0.00",
+     "sip": "47392.37",
+     "lump": "5070343.19",
+     "years_to": "25",
+     "years_in": "25"
+    }
+   },
+   "targetInputs": {
+    "mode": "last",
+    "corpus": "68882963.8466",
+    "rate": "8",
+    "withdrawal": "60000",
+    "years": "25",
+    "increase": "6"
+   },
+   "target_kb": {
+    "answer": "more than 100 years",
+    "values": {
+     "rate_m": "0.6434"
+    }
+   }
+  },
+  {
+   "source": "hpr",
+   "target": "compare",
+   "field": "sipRet",
+   "sourceInputs": {
+    "begin": "100000",
+    "end": "185000",
+    "income": "0",
+    "period": "years",
+    "years": "5",
+    "start": "2021-04-01",
+    "finish": "2026-03-31",
+    "inflation": "",
+    "tax": ""
+   },
+   "source_kb": {
+    "answer": "85",
+    "values": {
+     "gain": "85000.00",
+     "cagr": "13.0926",
+     "simple": "17",
+     "multiple": "1.85",
+     "years": "5"
+    }
+   },
+   "filled": "13.0926408998"
+  },
+  {
+   "source": "dated_flows",
+   "target": "compare",
+   "field": "sipRet",
+   "sourceInputs": {
+    "flows": [
+     {
+      "date": "2025-04-05",
+      "amount": "-10000"
+     },
+     {
+      "date": "2025-07-05",
+      "amount": "-10000"
+     },
+     {
+      "date": "2025-10-05",
+      "amount": "-10000"
+     },
+     {
+      "date": "2026-01-05",
+      "amount": "-10000"
+     },
+     {
+      "date": "2026-03-31",
+      "amount": "43500"
+     }
+    ],
+    "rate": "10"
+   },
+   "source_kb": {
+    "answer": "991.47",
+    "values": {
+     "xirr": "14.5967",
+     "inflows": "43500.00",
+     "outflows": "-40000.00",
+     "net": "3500.00",
+     "days": "360",
+     "absolute": "8.75"
+    }
+   },
+   "filled": "14.5967422946"
+  },
+  {
+   "source": "loan",
+   "target": "prepayment",
+   "field": "principal",
+   "sourceInputs": {
+    "solve": "emi",
+    "principal": "5000000",
+    "rate": "8.5",
+    "months": "240",
+    "emi": "43391.16",
+    "start": "2023-06-10",
+    "from_month": "",
+    "to_month": ""
+   },
+   "source_kb": {
+    "answer": "43391.16",
+    "values": {
+     "interest": "5413878.80",
+     "total": "10413878.80",
+     "ratio": "108.2776",
+     "ear": "8.8391"
+    }
+   },
+   "targetInputs": {
+    "principal": "4600782.12187",
+    "rate": "8.5",
+    "months": "197",
+    "lump": "500000",
+    "lump_month": "12",
+    "extra": "0",
+    "mode": "tenure"
+   },
+   "target_kb": {
+    "answer": "1118689.42",
+    "values": {
+     "emi": "43391.16",
+     "months_now": "197",
+     "months_new": "160",
+     "sooner": "3 years 1 months",
+     "int_now": "3947276.73",
+     "int_new": "2828587.30",
+     "per_rupee": "2.2374"
+    }
+   }
+  },
+  {
+   "source": "loan",
+   "target": "prepayment",
+   "field": "rate",
+   "sourceInputs": {
+    "solve": "emi",
+    "principal": "5000000",
+    "rate": "8.5",
+    "months": "240",
+    "emi": "43391.16",
+    "start": "2023-06-10",
+    "from_month": "",
+    "to_month": ""
+   },
+   "source_kb": {
+    "answer": "43391.16",
+    "values": {
+     "interest": "5413878.80",
+     "total": "10413878.80",
+     "ratio": "108.2776",
+     "ear": "8.8391"
+    }
+   },
+   "targetInputs": {
+    "principal": "4600782.12187",
+    "rate": "8.5",
+    "months": "197",
+    "lump": "500000",
+    "lump_month": "12",
+    "extra": "0",
+    "mode": "tenure"
+   },
+   "target_kb": {
+    "answer": "1118689.42",
+    "values": {
+     "emi": "43391.16",
+     "months_now": "197",
+     "months_new": "160",
+     "sooner": "3 years 1 months",
+     "int_now": "3947276.73",
+     "int_new": "2828587.30",
+     "per_rupee": "2.2374"
+    }
+   }
+  },
+  {
+   "source": "loan",
+   "target": "prepayment",
+   "field": "months",
+   "sourceInputs": {
+    "solve": "emi",
+    "principal": "5000000",
+    "rate": "8.5",
+    "months": "240",
+    "emi": "43391.16",
+    "start": "2023-06-10",
+    "from_month": "",
+    "to_month": ""
+   },
+   "source_kb": {
+    "answer": "43391.16",
+    "values": {
+     "interest": "5413878.80",
+     "total": "10413878.80",
+     "ratio": "108.2776",
+     "ear": "8.8391"
+    }
+   },
+   "targetInputs": {
+    "principal": "4600782.12187",
+    "rate": "8.5",
+    "months": "197",
+    "lump": "500000",
+    "lump_month": "12",
+    "extra": "0",
+    "mode": "tenure"
+   },
+   "target_kb": {
+    "answer": "1118689.42",
+    "values": {
+     "emi": "43391.16",
+     "months_now": "197",
+     "months_new": "160",
+     "sooner": "3 years 1 months",
+     "int_now": "3947276.73",
+     "int_new": "2828587.30",
+     "per_rupee": "2.2374"
+    }
+   }
+  },
+  {
+   "source": "loan",
+   "target": "balance_transfer",
+   "field": "balance",
+   "sourceInputs": {
+    "solve": "emi",
+    "principal": "5000000",
+    "rate": "8.5",
+    "months": "240",
+    "emi": "43391.16",
+    "start": "2023-06-10",
+    "from_month": "",
+    "to_month": ""
+   },
+   "source_kb": {
+    "answer": "43391.16",
+    "values": {
+     "interest": "5413878.80",
+     "total": "10413878.80",
+     "ratio": "108.2776",
+     "ear": "8.8391"
+    }
+   },
+   "targetInputs": {
+    "balance": "4600782.12187",
+    "months": "197",
+    "old_rate": "8.5",
+    "new_rate": "8.4",
+    "cost": "25000"
+   },
+   "target_kb": {
+    "answer": "29292.26",
+    "values": {
+     "emi_old": "43391.16",
+     "emi_new": "43115.57",
+     "monthly": "275.60",
+     "int_saved": "54292.26",
+     "breakeven": "90.7128"
+    }
+   }
+  },
+  {
+   "source": "loan",
+   "target": "balance_transfer",
+   "field": "months",
+   "sourceInputs": {
+    "solve": "emi",
+    "principal": "5000000",
+    "rate": "8.5",
+    "months": "240",
+    "emi": "43391.16",
+    "start": "2023-06-10",
+    "from_month": "",
+    "to_month": ""
+   },
+   "source_kb": {
+    "answer": "43391.16",
+    "values": {
+     "interest": "5413878.80",
+     "total": "10413878.80",
+     "ratio": "108.2776",
+     "ear": "8.8391"
+    }
+   },
+   "targetInputs": {
+    "balance": "4600782.12187",
+    "months": "197",
+    "old_rate": "8.5",
+    "new_rate": "8.4",
+    "cost": "25000"
+   },
+   "target_kb": {
+    "answer": "29292.26",
+    "values": {
+     "emi_old": "43391.16",
+     "emi_new": "43115.57",
+     "monthly": "275.60",
+     "int_saved": "54292.26",
+     "breakeven": "90.7128"
+    }
+   }
+  },
+  {
+   "source": "loan",
+   "target": "balance_transfer",
+   "field": "old_rate",
+   "sourceInputs": {
+    "solve": "emi",
+    "principal": "5000000",
+    "rate": "8.5",
+    "months": "240",
+    "emi": "43391.16",
+    "start": "2023-06-10",
+    "from_month": "",
+    "to_month": ""
+   },
+   "source_kb": {
+    "answer": "43391.16",
+    "values": {
+     "interest": "5413878.80",
+     "total": "10413878.80",
+     "ratio": "108.2776",
+     "ear": "8.8391"
+    }
+   },
+   "targetInputs": {
+    "balance": "4600782.12187",
+    "months": "197",
+    "old_rate": "8.5",
+    "new_rate": "8.4",
+    "cost": "25000"
+   },
+   "target_kb": {
+    "answer": "29292.26",
+    "values": {
+     "emi_old": "43391.16",
+     "emi_new": "43115.57",
+     "monthly": "275.60",
+     "int_saved": "54292.26",
+     "breakeven": "90.7128"
+    }
+   }
+  },
+  {
+   "source": "loan_cost",
+   "target": "loan_compare",
+   "field": "offers",
+   "sourceInputs": {
+    "principal": "1000000",
+    "rate": "10.5",
+    "months": "60",
+    "fee_pct": "2",
+    "gst": "18",
+    "charges": "5000",
+    "financed": "0"
+   },
+   "source_kb": {
+    "answer": "11.7667",
+    "values": {
+     "ear": "12.4225",
+     "quoted": "10.5",
+     "emi": "21493.90",
+     "fees": "28600.00",
+     "received": "971400.00",
+     "total": "1289634.02",
+     "cost": "318234.02"
+    }
+   },
+   "targetInputs": {
+    "offers": [
+     {
+      "name": "Bank A",
+      "amount": "1000000",
+      "rate": "10.5",
+      "months": "60",
+      "fees": "28600"
+     },
+     {
+      "name": "Bank B",
+      "amount": "5000000",
+      "rate": "8.35",
+      "months": "240",
+      "fees": "59000"
+     },
+     {
+      "name": "Bank C",
+      "amount": "5000000",
+      "rate": "8.65",
+      "months": "240",
+      "fees": "0"
+     }
+    ]
+   },
+   "target_kb": {
+    "answer": "Bank B",
+    "values": {
+     "best_apr": "8.5123"
+    }
+   }
+  },
+  {
+   "source": "loan",
+   "target": "rent_buy",
+   "field": "loan_rate",
+   "sourceInputs": {
+    "solve": "emi",
+    "principal": "5000000",
+    "rate": "8.5",
+    "months": "240",
+    "emi": "43391.16",
+    "start": "2023-06-10",
+    "from_month": "",
+    "to_month": ""
+   },
+   "source_kb": {
+    "answer": "43391.16",
+    "values": {
+     "interest": "5413878.80",
+     "total": "10413878.80",
+     "ratio": "108.2776",
+     "ear": "8.8391"
+    }
+   },
+   "targetInputs": {
+    "price": "10000000",
+    "down": "20",
+    "costs": "7",
+    "loan_rate": "8.5",
+    "tenure": "20",
+    "maintenance": "1",
+    "appreciation": "5",
+    "rent": "30000",
+    "rent_increase": "6",
+    "invest_return": "11",
+    "horizon": "20"
+   },
+   "target_kb": {
+    "answer": "Renting and investing",
+    "values": {
+     "buy": "26536556.26",
+     "rent": "50680220.53",
+     "gap": "24143664.28",
+     "emi": "69425.86",
+     "home": "26532977.05"
+    }
+   }
+  },
+  {
+   "source": "loan",
+   "target": "rent_buy",
+   "field": "tenure",
+   "sourceInputs": {
+    "solve": "emi",
+    "principal": "5000000",
+    "rate": "8.5",
+    "months": "240",
+    "emi": "43391.16",
+    "start": "2023-06-10",
+    "from_month": "",
+    "to_month": ""
+   },
+   "source_kb": {
+    "answer": "43391.16",
+    "values": {
+     "interest": "5413878.80",
+     "total": "10413878.80",
+     "ratio": "108.2776",
+     "ear": "8.8391"
+    }
+   },
+   "targetInputs": {
+    "price": "10000000",
+    "down": "20",
+    "costs": "7",
+    "loan_rate": "8.5",
+    "tenure": "20",
+    "maintenance": "1",
+    "appreciation": "5",
+    "rent": "30000",
+    "rent_increase": "6",
+    "invest_return": "11",
+    "horizon": "20"
+   },
+   "target_kb": {
+    "answer": "Renting and investing",
+    "values": {
+     "buy": "26536556.26",
+     "rent": "50680220.53",
+     "gap": "24143664.28",
+     "emi": "69425.86",
+     "home": "26532977.05"
+    }
+   }
+  },
+  {
+   "source": "portfolio",
+   "target": "var",
+   "field": "mean",
+   "sourceInputs": {
+    "assets": [
+     {
+      "name": "Equity",
+      "w": "60",
+      "er": "13",
+      "sd": "18"
+     },
+     {
+      "name": "Debt",
+      "w": "40",
+      "er": "7",
+      "sd": "4"
+     }
+    ],
+    "corr": [
+     {
+      "a": "Equity",
+      "b": "Debt",
+      "rho": "0.1"
+     }
+    ],
+    "rf": "7"
+   },
+   "source_kb": {
+    "answer": "11.075",
+    "values": {
+     "er": "10.6",
+     "weighted_sd": "12.4",
+     "div_ratio": "1.1196",
+     "sharpe": "0.3251",
+     "mv_w1": "2.7027",
+     "mv_sd": "3.9702",
+     "mv_er": "7.1622"
+    }
+   },
+   "targetInputs": {
+    "method": "parametric",
+    "amount": "1000000",
+    "confidence": "95",
+    "days": "1",
+    "mean": "10.6",
+    "sd": "11.07501693",
+    "basis": "252",
+    "returns": [
+     {
+      "r": "1.2"
+     },
+     {
+      "r": "-0.8"
+     },
+     {
+      "r": "0.5"
+     },
+     {
+      "r": "-2.1"
+     },
+     {
+      "r": "1.7"
+     },
+     {
+      "r": "0.3"
+     },
+     {
+      "r": "-1.4"
+     },
+     {
+      "r": "2.2"
+     },
+     {
+      "r": "-0.6"
+     },
+     {
+      "r": "0.9"
+     },
+     {
+      "r": "-3.0"
+     },
+     {
+      "r": "1.1"
+     },
+     {
+      "r": "0.4"
+     },
+     {
+      "r": "-0.2"
+     },
+     {
+      "r": "1.8"
+     },
+     {
+      "r": "-1.1"
+     },
+     {
+      "r": "0.7"
+     },
+     {
+      "r": "-2.5"
+     },
+     {
+      "r": "1.3"
+     },
+     {
+      "r": "0.1"
+     }
+    ]
+   },
+   "target_kb": {
+    "answer": "11054.86",
+    "values": {
+     "var_pct": "1.1055",
+     "es": "13970.10",
+     "z": "1.644854",
+     "prob": "5"
+    }
+   }
+  },
+  {
+   "source": "portfolio",
+   "target": "safety_first",
+   "field": "data",
+   "sourceInputs": {
+    "assets": [
+     {
+      "name": "Equity",
+      "w": "60",
+      "er": "13",
+      "sd": "18"
+     },
+     {
+      "name": "Debt",
+      "w": "40",
+      "er": "7",
+      "sd": "4"
+     }
+    ],
+    "corr": [
+     {
+      "a": "Equity",
+      "b": "Debt",
+      "rho": "0.1"
+     }
+    ],
+    "rf": "7"
+   },
+   "source_kb": {
+    "answer": "11.075",
+    "values": {
+     "er": "10.6",
+     "weighted_sd": "12.4",
+     "div_ratio": "1.1196",
+     "sharpe": "0.3251",
+     "mv_w1": "2.7027",
+     "mv_sd": "3.9702",
+     "mv_er": "7.1622"
+    }
+   },
+   "targetInputs": {
+    "threshold": "4",
+    "data": [
+     {
+      "name": "Portfolio",
+      "er": "10.6",
+      "sd": "11.07501693"
+     },
+     {
+      "name": "B",
+      "er": "11",
+      "sd": "20"
+     },
+     {
+      "name": "C",
+      "er": "6.5",
+      "sd": "5"
+     }
+    ]
+   },
+   "target_kb": {
+    "answer": "Portfolio",
+    "values": {
+     "sfr": "0.5959",
+     "shortfall": "27.5609"
+    }
+   }
+  }
+ ]
+}

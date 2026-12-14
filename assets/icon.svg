@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- App icon: #141311 rounded tile, dark-theme bars at 65%, centred. tools/icons.js renders the PNGs from this file
+       (the full-bleed and maskable variants drop the rounded corners and shrink the bars into the safe zone). -->
+  <rect id="tile" width="100" height="100" rx="22" fill="#141311"/>
+  <g id="bars" transform="translate(17.5 16.85) scale(.65)">
+    <rect x="14" y="58" width="18" height="28" rx="4" fill="#f3ede2"/>
+    <rect x="41" y="40" width="18" height="46" rx="4" fill="#f3ede2"/>
+    <rect x="68" y="16" width="18" height="70" rx="4" fill="#d4ad5c"/>
+  </g>
+</svg>

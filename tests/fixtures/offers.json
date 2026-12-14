@@ -1,0 +1,180 @@
+{
+ "_": {
+  "source": "KB engine POST /api/v1/calc/run (Kuberlekha v0.22.0), recorded 2026-12-14",
+  "what": "loan_compare (Compare offers): answer + every value"
+ },
+ "cases": [
+  {
+   "inputs": {
+    "offers": [
+     {
+      "name": "Bank A",
+      "amount": "5000000",
+      "rate": "8.5",
+      "months": "240",
+      "fees": "10000"
+     },
+     {
+      "name": "Bank B",
+      "amount": "5000000",
+      "rate": "8.35",
+      "months": "240",
+      "fees": "59000"
+     },
+     {
+      "name": "Bank C",
+      "amount": "5000000",
+      "rate": "8.65",
+      "months": "240",
+      "fees": "0"
+     }
+    ]
+   },
+   "answer": "Bank B",
+   "values": {
+    "best_apr": "8.5123"
+   }
+  },
+  {
+   "inputs": {
+    "offers": [
+     {
+      "name": "HDFC",
+      "amount": "3000000",
+      "rate": "8.75",
+      "months": "180",
+      "fees": "15000"
+     },
+     {
+      "name": "SBI",
+      "amount": "3000000",
+      "rate": "8.6",
+      "months": "180",
+      "fees": "35400"
+     }
+    ]
+   },
+   "answer": "SBI",
+   "values": {
+    "best_apr": "8.8006"
+   }
+  },
+  {
+   "inputs": {
+    "offers": [
+     {
+      "name": "Car A",
+      "amount": "800000",
+      "rate": "9.25",
+      "months": "60",
+      "fees": "5000"
+     },
+     {
+      "name": "Car B",
+      "amount": "800000",
+      "rate": "8.9",
+      "months": "60",
+      "fees": "15000"
+     },
+     {
+      "name": "Car C",
+      "amount": "800000",
+      "rate": "9.5",
+      "months": "60",
+      "fees": "0"
+     },
+     {
+      "name": "Car D",
+      "amount": "750000",
+      "rate": "9.1",
+      "months": "48",
+      "fees": "2500"
+     }
+    ]
+   },
+   "answer": "Car D",
+   "values": {
+    "best_apr": "9.2752"
+   }
+  },
+  {
+   "inputs": {
+    "offers": [
+     {
+      "name": "Personal X",
+      "amount": "500000",
+      "rate": "12.5",
+      "months": "36",
+      "fees": "10000"
+     },
+     {
+      "name": "Personal Y",
+      "amount": "500000",
+      "rate": "11.75",
+      "months": "48",
+      "fees": "12500"
+     }
+    ]
+   },
+   "answer": "Personal Y",
+   "values": {
+    "best_apr": "13.1124"
+   }
+  },
+  {
+   "inputs": {
+    "offers": [
+     {
+      "name": "Edu 1",
+      "amount": "1500000",
+      "rate": "10",
+      "months": "120",
+      "fees": "0"
+     },
+     {
+      "name": "Edu 2",
+      "amount": "1500000",
+      "rate": "9.6",
+      "months": "120",
+      "fees": "20000"
+     },
+     {
+      "name": "Edu 3",
+      "amount": "1400000",
+      "rate": "9.9",
+      "months": "84",
+      "fees": "5000"
+     }
+    ]
+   },
+   "answer": "Edu 2",
+   "values": {
+    "best_apr": "9.9188"
+   }
+  },
+  {
+   "inputs": {
+    "offers": [
+     {
+      "name": "L1",
+      "amount": "2500000",
+      "rate": "8.4",
+      "months": "300",
+      "fees": "50000"
+     },
+     {
+      "name": "L2",
+      "amount": "2500000",
+      "rate": "8.9",
+      "months": "300",
+      "fees": "0"
+     }
+    ]
+   },
+   "answer": "L1",
+   "values": {
+    "best_apr": "8.6417"
+   }
+  }
+ ]
+}

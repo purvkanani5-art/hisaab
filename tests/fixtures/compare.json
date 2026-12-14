@@ -1,0 +1,1630 @@
+{
+ "_": {
+  "source": "KB engine POST /api/v1/calc/run (Kuberlekha v0.22.0), recorded 2026-12-14",
+  "what": "Save & compare: scheme line value before tax vs KB for the mapped inputs; tax = hand-checked tax layer cases (JS values, TAX_RULES FY 2026-27)"
+ },
+ "lines": [
+  {
+   "set": {
+    "amount": 10000,
+    "years": 15
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "10000",
+    "rate": "12",
+    "years": "15",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 5045760
+  },
+  {
+   "set": {
+    "amount": 10000,
+    "years": 15
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "10000",
+    "rate": "13",
+    "years": "15",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 5556812.78
+  },
+  {
+   "set": {
+    "amount": 10000,
+    "years": 15
+   },
+   "scheme": "rd",
+   "key": "rd",
+   "raw": {
+    "monthly": "10000",
+    "rate": "7",
+    "months": "180"
+   },
+   "before": 3176822.18
+  },
+  {
+   "set": {
+    "amount": 10000,
+    "years": 15
+   },
+   "scheme": "ppf",
+   "key": "ppf",
+   "raw": {
+    "deposit": "120000",
+    "rate": "7.1",
+    "years": "15"
+   },
+   "before": 3254567.38
+  },
+  {
+   "set": {
+    "amount": 10000,
+    "years": 15
+   },
+   "scheme": "ssy",
+   "key": "ssy",
+   "raw": {
+    "deposit": "120000",
+    "rate": "8.2",
+    "age": "0"
+   },
+   "before": 3580791.46
+  },
+  {
+   "set": {
+    "amount": 10000,
+    "years": 15
+   },
+   "scheme": "epf",
+   "key": "epf",
+   "raw": {
+    "basic": "10000",
+    "growth": "0",
+    "rate": "8.25",
+    "years": "15",
+    "opening": "0",
+    "employee": "100",
+    "employer": "0"
+   },
+   "before": 3470819.08
+  },
+  {
+   "set": {
+    "amount": 10000,
+    "years": 15
+   },
+   "scheme": "nps",
+   "key": "nps",
+   "raw": {
+    "monthly": "10000",
+    "years": "15",
+    "rate": "10",
+    "step_up": "0",
+    "annuity_share": "40",
+    "annuity_rate": "6"
+   },
+   "before": 4016212.18
+  },
+  {
+   "set": {
+    "amount": 5000,
+    "years": 20,
+    "sipRet": 11,
+    "npsRet": 9.5,
+    "bankRate": 6.8
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "5000",
+    "rate": "11",
+    "years": "20",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 4367865.27
+  },
+  {
+   "set": {
+    "amount": 5000,
+    "years": 20,
+    "sipRet": 11,
+    "npsRet": 9.5,
+    "bankRate": 6.8
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "5000",
+    "rate": "13",
+    "years": "20",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 5727595.72
+  },
+  {
+   "set": {
+    "amount": 5000,
+    "years": 20,
+    "sipRet": 11,
+    "npsRet": 9.5,
+    "bankRate": 6.8
+   },
+   "scheme": "rd",
+   "key": "rd",
+   "raw": {
+    "monthly": "5000",
+    "rate": "6.8",
+    "months": "240"
+   },
+   "before": 2544857.67
+  },
+  {
+   "set": {
+    "amount": 5000,
+    "years": 20,
+    "sipRet": 11,
+    "npsRet": 9.5,
+    "bankRate": 6.8
+   },
+   "scheme": "ppf",
+   "key": "ppf",
+   "raw": {
+    "deposit": "60000",
+    "rate": "7.1",
+    "years": "20"
+   },
+   "before": 2663315.27
+  },
+  {
+   "set": {
+    "amount": 5000,
+    "years": 20,
+    "sipRet": 11,
+    "npsRet": 9.5,
+    "bankRate": 6.8
+   },
+   "scheme": "ssy",
+   "key": "ssy",
+   "raw": {
+    "deposit": "60000",
+    "rate": "8.2",
+    "age": "0"
+   },
+   "before": 2655127.23
+  },
+  {
+   "set": {
+    "amount": 5000,
+    "years": 20,
+    "sipRet": 11,
+    "npsRet": 9.5,
+    "bankRate": 6.8
+   },
+   "scheme": "epf",
+   "key": "epf",
+   "raw": {
+    "basic": "5000",
+    "growth": "0",
+    "rate": "8.25",
+    "years": "20",
+    "opening": "0",
+    "employee": "100",
+    "employer": "0"
+   },
+   "before": 2949098.89
+  },
+  {
+   "set": {
+    "amount": 5000,
+    "years": 20,
+    "sipRet": 11,
+    "npsRet": 9.5,
+    "bankRate": 6.8
+   },
+   "scheme": "nps",
+   "key": "nps",
+   "raw": {
+    "monthly": "5000",
+    "years": "20",
+    "rate": "9.5",
+    "step_up": "0",
+    "annuity_share": "40",
+    "annuity_rate": "6"
+   },
+   "before": 3412119.76
+  },
+  {
+   "set": {
+    "amount": 12500,
+    "years": 25,
+    "slab": 20
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "12500",
+    "rate": "12",
+    "years": "25",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 23720438.66
+  },
+  {
+   "set": {
+    "amount": 12500,
+    "years": 25,
+    "slab": 20
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "12500",
+    "rate": "13",
+    "years": "25",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 28392937.65
+  },
+  {
+   "set": {
+    "amount": 12500,
+    "years": 25,
+    "slab": 20
+   },
+   "scheme": "rd",
+   "key": "rd",
+   "raw": {
+    "monthly": "12500",
+    "rate": "7",
+    "months": "300"
+   },
+   "before": 10119670.23
+  },
+  {
+   "set": {
+    "amount": 12500,
+    "years": 25,
+    "slab": 20
+   },
+   "scheme": "ppf",
+   "key": "ppf",
+   "raw": {
+    "deposit": "150000",
+    "rate": "7.1",
+    "years": "25"
+   },
+   "before": 10308014.97
+  },
+  {
+   "set": {
+    "amount": 12500,
+    "years": 25,
+    "slab": 20
+   },
+   "scheme": "ssy",
+   "key": "ssy",
+   "raw": {
+    "deposit": "150000",
+    "rate": "8.2",
+    "age": "0"
+   },
+   "before": 7182119.17
+  },
+  {
+   "set": {
+    "amount": 12500,
+    "years": 25,
+    "slab": 20
+   },
+   "scheme": "epf",
+   "key": "epf",
+   "raw": {
+    "basic": "12500",
+    "growth": "0",
+    "rate": "8.25",
+    "years": "25",
+    "opening": "0",
+    "employee": "100",
+    "employer": "0"
+   },
+   "before": 11882856.61
+  },
+  {
+   "set": {
+    "amount": 12500,
+    "years": 25,
+    "slab": 20
+   },
+   "scheme": "nps",
+   "key": "nps",
+   "raw": {
+    "monthly": "12500",
+    "years": "25",
+    "rate": "10",
+    "step_up": "0",
+    "annuity_share": "40",
+    "annuity_rate": "6"
+   },
+   "before": 15539495.07
+  },
+  {
+   "set": {
+    "amount": 25000,
+    "years": 10,
+    "elssRet": 14
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "25000",
+    "rate": "12",
+    "years": "10",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 5808476.91
+  },
+  {
+   "set": {
+    "amount": 25000,
+    "years": 10,
+    "elssRet": 14
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "25000",
+    "rate": "14",
+    "years": "10",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 6552284.57
+  },
+  {
+   "set": {
+    "amount": 25000,
+    "years": 10,
+    "elssRet": 14
+   },
+   "scheme": "rd",
+   "key": "rd",
+   "raw": {
+    "monthly": "25000",
+    "rate": "7",
+    "months": "120"
+   },
+   "before": 4342543.37
+  },
+  {
+   "set": {
+    "amount": 25000,
+    "years": 10,
+    "elssRet": 14
+   },
+   "scheme": "ppf",
+   "key": "ppf",
+   "raw": {
+    "deposit": "150000",
+    "rate": "7.1",
+    "years": "15"
+   },
+   "before": 2230123.98
+  },
+  {
+   "set": {
+    "amount": 25000,
+    "years": 10,
+    "elssRet": 14
+   },
+   "scheme": "ssy",
+   "key": "ssy",
+   "raw": {
+    "deposit": "150000",
+    "rate": "8.2",
+    "age": "0"
+   },
+   "before": 2373617.52
+  },
+  {
+   "set": {
+    "amount": 25000,
+    "years": 10,
+    "elssRet": 14
+   },
+   "scheme": "epf",
+   "key": "epf",
+   "raw": {
+    "basic": "25000",
+    "growth": "0",
+    "rate": "8.25",
+    "years": "10",
+    "opening": "0",
+    "employee": "100",
+    "employer": "0"
+   },
+   "before": 4594436.53
+  },
+  {
+   "set": {
+    "amount": 25000,
+    "years": 10,
+    "elssRet": 14
+   },
+   "scheme": "nps",
+   "key": "nps",
+   "raw": {
+    "monthly": "25000",
+    "years": "10",
+    "rate": "10",
+    "step_up": "0",
+    "annuity_share": "40",
+    "annuity_rate": "6"
+   },
+   "before": 5036439.98
+  },
+  {
+   "set": {
+    "amount": 3000,
+    "years": 30,
+    "elssRet": 13,
+    "regime": "new"
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "3000",
+    "rate": "12",
+    "years": "30",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 10589741.32
+  },
+  {
+   "set": {
+    "amount": 3000,
+    "years": 30,
+    "elssRet": 13,
+    "regime": "new"
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "3000",
+    "rate": "13",
+    "years": "30",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 13261940.62
+  },
+  {
+   "set": {
+    "amount": 3000,
+    "years": 30,
+    "elssRet": 13,
+    "regime": "new"
+   },
+   "scheme": "rd",
+   "key": "rd",
+   "raw": {
+    "monthly": "3000",
+    "rate": "7",
+    "months": "360"
+   },
+   "before": 3651899.68
+  },
+  {
+   "set": {
+    "amount": 3000,
+    "years": 30,
+    "elssRet": 13,
+    "regime": "new"
+   },
+   "scheme": "ppf",
+   "key": "ppf",
+   "raw": {
+    "deposit": "36000",
+    "rate": "7.1",
+    "years": "30"
+   },
+   "before": 3708218.54
+  },
+  {
+   "set": {
+    "amount": 3000,
+    "years": 30,
+    "elssRet": 13,
+    "regime": "new"
+   },
+   "scheme": "ssy",
+   "key": "ssy",
+   "raw": {
+    "deposit": "36000",
+    "rate": "8.2",
+    "age": "0"
+   },
+   "before": 1723708.6
+  },
+  {
+   "set": {
+    "amount": 3000,
+    "years": 30,
+    "elssRet": 13,
+    "regime": "new"
+   },
+   "scheme": "epf",
+   "key": "epf",
+   "raw": {
+    "basic": "3000",
+    "growth": "0",
+    "rate": "8.25",
+    "years": "30",
+    "opening": "0",
+    "employee": "100",
+    "employer": "0"
+   },
+   "before": 4460818.15
+  },
+  {
+   "set": {
+    "amount": 3000,
+    "years": 30,
+    "elssRet": 13,
+    "regime": "new"
+   },
+   "scheme": "nps",
+   "key": "nps",
+   "raw": {
+    "monthly": "3000",
+    "years": "30",
+    "rate": "10",
+    "step_up": "0",
+    "annuity_share": "40",
+    "annuity_rate": "6"
+   },
+   "before": 6237878.15
+  },
+  {
+   "set": {
+    "amount": 40000,
+    "years": 12,
+    "slab": 10
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "40000",
+    "rate": "12",
+    "years": "12",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 12890087
+  },
+  {
+   "set": {
+    "amount": 40000,
+    "years": 12,
+    "slab": 10
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "40000",
+    "rate": "13",
+    "years": "12",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 13880692.26
+  },
+  {
+   "set": {
+    "amount": 40000,
+    "years": 12,
+    "slab": 10
+   },
+   "scheme": "rd",
+   "key": "rd",
+   "raw": {
+    "monthly": "40000",
+    "rate": "7",
+    "months": "144"
+   },
+   "before": 9015301.6
+  },
+  {
+   "set": {
+    "amount": 40000,
+    "years": 12,
+    "slab": 10
+   },
+   "scheme": "ppf",
+   "key": "ppf",
+   "raw": {
+    "deposit": "150000",
+    "rate": "7.1",
+    "years": "15"
+   },
+   "before": 2890749.79
+  },
+  {
+   "set": {
+    "amount": 40000,
+    "years": 12,
+    "slab": 10
+   },
+   "scheme": "ssy",
+   "key": "ssy",
+   "raw": {
+    "deposit": "150000",
+    "rate": "8.2",
+    "age": "0"
+   },
+   "before": 3116759.6
+  },
+  {
+   "set": {
+    "amount": 40000,
+    "years": 12,
+    "slab": 10
+   },
+   "scheme": "epf",
+   "key": "epf",
+   "raw": {
+    "basic": "40000",
+    "growth": "0",
+    "rate": "8.25",
+    "years": "12",
+    "opening": "0",
+    "employee": "100",
+    "employer": "0"
+   },
+   "before": 9658332.72
+  },
+  {
+   "set": {
+    "amount": 40000,
+    "years": 12,
+    "slab": 10
+   },
+   "scheme": "nps",
+   "key": "nps",
+   "raw": {
+    "monthly": "40000",
+    "years": "12",
+    "rate": "10",
+    "step_up": "0",
+    "annuity_share": "40",
+    "annuity_rate": "6"
+   },
+   "before": 10812352.88
+  },
+  {
+   "set": {
+    "amount": 8000,
+    "years": 18,
+    "npsRet": 11
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "8000",
+    "rate": "12",
+    "years": "18",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 6123513.89
+  },
+  {
+   "set": {
+    "amount": 8000,
+    "years": 18,
+    "npsRet": 11
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "8000",
+    "rate": "13",
+    "years": "18",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 6905825.93
+  },
+  {
+   "set": {
+    "amount": 8000,
+    "years": 18,
+    "npsRet": 11
+   },
+   "scheme": "rd",
+   "key": "rd",
+   "raw": {
+    "monthly": "8000",
+    "rate": "7",
+    "months": "216"
+   },
+   "before": 3450749.36
+  },
+  {
+   "set": {
+    "amount": 8000,
+    "years": 18,
+    "npsRet": 11
+   },
+   "scheme": "ppf",
+   "key": "ppf",
+   "raw": {
+    "deposit": "96000",
+    "rate": "7.1",
+    "years": "20"
+   },
+   "before": 3529405.22
+  },
+  {
+   "set": {
+    "amount": 8000,
+    "years": 18,
+    "npsRet": 11
+   },
+   "scheme": "ssy",
+   "key": "ssy",
+   "raw": {
+    "deposit": "96000",
+    "rate": "8.2",
+    "age": "0"
+   },
+   "before": 3628697.78
+  },
+  {
+   "set": {
+    "amount": 8000,
+    "years": 18,
+    "npsRet": 11
+   },
+   "scheme": "epf",
+   "key": "epf",
+   "raw": {
+    "basic": "8000",
+    "growth": "0",
+    "rate": "8.25",
+    "years": "18",
+    "opening": "0",
+    "employee": "100",
+    "employer": "0"
+   },
+   "before": 3848506.78
+  },
+  {
+   "set": {
+    "amount": 8000,
+    "years": 18,
+    "npsRet": 11
+   },
+   "scheme": "nps",
+   "key": "nps",
+   "raw": {
+    "monthly": "8000",
+    "years": "18",
+    "rate": "11",
+    "step_up": "0",
+    "annuity_share": "40",
+    "annuity_rate": "6"
+   },
+   "before": 5121679.34
+  },
+  {
+   "set": {
+    "amount": 6000,
+    "years": 7,
+    "bankRate": 7.5
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "6000",
+    "rate": "12",
+    "years": "7",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 791873.98
+  },
+  {
+   "set": {
+    "amount": 6000,
+    "years": 7,
+    "bankRate": 7.5
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "6000",
+    "rate": "13",
+    "years": "7",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 824202.33
+  },
+  {
+   "set": {
+    "amount": 6000,
+    "years": 7,
+    "bankRate": 7.5
+   },
+   "scheme": "rd",
+   "key": "rd",
+   "raw": {
+    "monthly": "6000",
+    "rate": "7.5",
+    "months": "84"
+   },
+   "before": 663140.91
+  },
+  {
+   "set": {
+    "amount": 6000,
+    "years": 7,
+    "bankRate": 7.5
+   },
+   "scheme": "ppf",
+   "key": "ppf",
+   "raw": {
+    "deposit": "72000",
+    "rate": "7.1",
+    "years": "15"
+   },
+   "before": 669371.36
+  },
+  {
+   "set": {
+    "amount": 6000,
+    "years": 7,
+    "bankRate": 7.5
+   },
+   "scheme": "ssy",
+   "key": "ssy",
+   "raw": {
+    "deposit": "72000",
+    "rate": "8.2",
+    "age": "0"
+   },
+   "before": 699392.01
+  },
+  {
+   "set": {
+    "amount": 6000,
+    "years": 7,
+    "bankRate": 7.5
+   },
+   "scheme": "epf",
+   "key": "epf",
+   "raw": {
+    "basic": "6000",
+    "growth": "0",
+    "rate": "8.25",
+    "years": "7",
+    "opening": "0",
+    "employee": "100",
+    "employer": "0"
+   },
+   "before": 676308.5
+  },
+  {
+   "set": {
+    "amount": 6000,
+    "years": 7,
+    "bankRate": 7.5
+   },
+   "scheme": "nps",
+   "key": "nps",
+   "raw": {
+    "monthly": "6000",
+    "years": "7",
+    "rate": "10",
+    "step_up": "0",
+    "annuity_share": "40",
+    "annuity_rate": "6"
+   },
+   "before": 719537.59
+  },
+  {
+   "set": {
+    "amount": 15000,
+    "years": 21,
+    "slab": 5
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "15000",
+    "rate": "12",
+    "years": "21",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 17080113.18
+  },
+  {
+   "set": {
+    "amount": 15000,
+    "years": 21,
+    "slab": 5
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "15000",
+    "rate": "13",
+    "years": "21",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "0",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 19747762.31
+  },
+  {
+   "set": {
+    "amount": 15000,
+    "years": 21,
+    "slab": 5
+   },
+   "scheme": "rd",
+   "key": "rd",
+   "raw": {
+    "monthly": "15000",
+    "rate": "7",
+    "months": "252"
+   },
+   "before": 8569662.78
+  },
+  {
+   "set": {
+    "amount": 15000,
+    "years": 21,
+    "slab": 5
+   },
+   "scheme": "ppf",
+   "key": "ppf",
+   "raw": {
+    "deposit": "150000",
+    "rate": "7.1",
+    "years": "25"
+   },
+   "before": 7291676.63
+  },
+  {
+   "set": {
+    "amount": 15000,
+    "years": 21,
+    "slab": 5
+   },
+   "scheme": "ssy",
+   "key": "ssy",
+   "raw": {
+    "deposit": "150000",
+    "rate": "8.2",
+    "age": "0"
+   },
+   "before": 7182119.17
+  },
+  {
+   "set": {
+    "amount": 15000,
+    "years": 21,
+    "slab": 5
+   },
+   "scheme": "epf",
+   "key": "epf",
+   "raw": {
+    "basic": "15000",
+    "growth": "0",
+    "rate": "8.25",
+    "years": "21",
+    "opening": "0",
+    "employee": "100",
+    "employer": "0"
+   },
+   "before": 9765242.4
+  },
+  {
+   "set": {
+    "amount": 15000,
+    "years": 21,
+    "slab": 5
+   },
+   "scheme": "nps",
+   "key": "nps",
+   "raw": {
+    "monthly": "15000",
+    "years": "21",
+    "rate": "10",
+    "step_up": "0",
+    "annuity_share": "40",
+    "annuity_rate": "6"
+   },
+   "before": 12135389.06
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 200000,
+    "years": 7,
+    "bankRate": 7.25
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "12",
+    "years": "7",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "200000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 461344.55
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 200000,
+    "years": 7,
+    "bankRate": 7.25
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "13",
+    "years": "7",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "200000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 494438.86
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 200000,
+    "years": 7,
+    "bankRate": 7.25
+   },
+   "scheme": "fd",
+   "key": "fd",
+   "raw": {
+    "principal": "200000",
+    "rate": "7.25",
+    "months": "84",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 330720.29
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 200000,
+    "years": 7,
+    "bankRate": 7.25
+   },
+   "scheme": "tsfd",
+   "key": "fd",
+   "raw": {
+    "principal": "200000",
+    "rate": "7.25",
+    "months": "84",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 330720.29
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 150000,
+    "years": 5,
+    "bankRate": 6.5,
+    "sipRet": 10
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "10",
+    "years": "5",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "150000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 246796.34
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 150000,
+    "years": 5,
+    "bankRate": 6.5,
+    "sipRet": 10
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "13",
+    "years": "5",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "150000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 286328.48
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 150000,
+    "years": 5,
+    "bankRate": 6.5,
+    "sipRet": 10
+   },
+   "scheme": "fd",
+   "key": "fd",
+   "raw": {
+    "principal": "150000",
+    "rate": "6.5",
+    "months": "60",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 207062.97
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 150000,
+    "years": 5,
+    "bankRate": 6.5,
+    "sipRet": 10
+   },
+   "scheme": "tsfd",
+   "key": "fd",
+   "raw": {
+    "principal": "150000",
+    "rate": "6.5",
+    "months": "60",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 207062.97
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 500000,
+    "years": 12,
+    "bankRate": 7.8,
+    "elssRet": 14
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "12",
+    "years": "12",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "500000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 2095307.8
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 500000,
+    "years": 12,
+    "bankRate": 7.8,
+    "elssRet": 14
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "14",
+    "years": "12",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "500000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 2656815.91
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 500000,
+    "years": 12,
+    "bankRate": 7.8,
+    "elssRet": 14
+   },
+   "scheme": "fd",
+   "key": "fd",
+   "raw": {
+    "principal": "500000",
+    "rate": "7.8",
+    "months": "144",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 1263447.06
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 500000,
+    "years": 12,
+    "bankRate": 7.8,
+    "elssRet": 14
+   },
+   "scheme": "tsfd",
+   "key": "fd",
+   "raw": {
+    "principal": "500000",
+    "rate": "7.8",
+    "months": "144",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 1263447.06
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 75000,
+    "years": 20,
+    "bankRate": 6.9
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "12",
+    "years": "20",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "75000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 816941.52
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 75000,
+    "years": 20,
+    "bankRate": 6.9
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "13",
+    "years": "20",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "75000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 995759.41
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 75000,
+    "years": 20,
+    "bankRate": 6.9
+   },
+   "scheme": "fd",
+   "key": "fd",
+   "raw": {
+    "principal": "75000",
+    "rate": "6.9",
+    "months": "240",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 294630.12
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 75000,
+    "years": 20,
+    "bankRate": 6.9
+   },
+   "scheme": "tsfd",
+   "key": "fd",
+   "raw": {
+    "principal": "75000",
+    "rate": "6.9",
+    "months": "240",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 294630.12
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 1000000,
+    "years": 9,
+    "bankRate": 7.1
+   },
+   "scheme": "sip",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "12",
+    "years": "9",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "1000000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 2928925.79
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 1000000,
+    "years": 9,
+    "bankRate": 7.1
+   },
+   "scheme": "elss",
+   "key": "sip",
+   "raw": {
+    "amount": "0",
+    "rate": "13",
+    "years": "9",
+    "step_up": "0",
+    "step_amount": "0",
+    "lump": "1000000",
+    "timing": "begin",
+    "basis": "nominal",
+    "inflation": ""
+   },
+   "before": 3201783.19
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 1000000,
+    "years": 9,
+    "bankRate": 7.1
+   },
+   "scheme": "fd",
+   "key": "fd",
+   "raw": {
+    "principal": "1000000",
+    "rate": "7.1",
+    "months": "108",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 1883996.09
+  },
+  {
+   "set": {
+    "lump": "lump",
+    "amount": 1000000,
+    "years": 9,
+    "bankRate": 7.1
+   },
+   "scheme": "tsfd",
+   "key": "fd",
+   "raw": {
+    "principal": "1000000",
+    "rate": "7.1",
+    "months": "108",
+    "days": "0",
+    "compounding": "4",
+    "payout": "cumulative",
+    "tds": ""
+   },
+   "before": 1883996.09
+  }
+ ],
+ "tax": [
+  {
+   "name": "ELSS 10k/m 15y 13% old 30%",
+   "set": {},
+   "scheme": "elss",
+   "paid": 1800000,
+   "before": 5556812.7803813,
+   "saved": 561600,
+   "along": 0,
+   "atEnd": 472135.661449569,
+   "after": 5084677.11893173
+  },
+  {
+   "name": "PPF 10k/m 15y 7.1% old 30%",
+   "set": {},
+   "scheme": "ppf",
+   "paid": 1800000,
+   "before": 3254567.3762303228,
+   "saved": 561600,
+   "along": 0,
+   "atEnd": 0,
+   "after": 3254567.3762303228
+  },
+  {
+   "name": "FD lump 2L 7y 7.25% old 30%",
+   "set": {
+    "lump": "lump",
+    "amount": 200000,
+    "years": 7,
+    "bankRate": 7.25
+   },
+   "scheme": "fd",
+   "paid": 200000,
+   "before": 330720.29139467876,
+   "saved": 0,
+   "along": 37623.03010438555,
+   "atEnd": 0,
+   "after": 282963.60484556813
+  },
+  {
+   "name": "SSY 10k/m at year 10",
+   "set": {
+    "years": 10
+   },
+   "scheme": "ssy",
+   "paid": 1200000,
+   "before": 1898894.0199701684,
+   "saved": 374400,
+   "along": 0,
+   "atEnd": 0,
+   "after": 1898894.0199701684
+  },
+  {
+   "name": "NPS 10k/m 15y 10% 30%",
+   "set": {},
+   "scheme": "nps",
+   "paid": 1800000,
+   "before": 4016212.1811746657,
+   "saved": 561600,
+   "along": 0,
+   "atEnd": 501223.2802105983,
+   "after": 3514988.9009640673
+  }
+ ]
+}
